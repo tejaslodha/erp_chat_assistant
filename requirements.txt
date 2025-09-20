@@ -1,0 +1,9 @@
+pandas
+sqlalchemy
+streamlit
+faiss-cpu
+python-dotenv
+sentence-transformers
+requests
+# Optional (Gemini SDK if you want to use it):
+google-generative-ai
